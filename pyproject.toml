@@ -1,0 +1,16 @@
+[project]
+name = "kursov-work-3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "flask>=3.0.0",
+    "Flask-SQLAlchemy==3.0.5",
+    "Flask-CORS==4.0.0",
+    "python-dateutil==2.8.2",
+    "matplotlib>=3.8.0",
+    "pytest==7.4.0",
+    "pytest-cov==4.1.0",
+]
